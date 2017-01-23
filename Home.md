@@ -13,4 +13,6 @@ build.bat
 startApp.bat
 
 You'll be prompted for the database password on each command.
+
+Finally to see the application running open a web browser at http://localhost:8080
 </pre>
