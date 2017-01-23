@@ -1,3 +1,4 @@
+<pre>
 Welcome to the home-locations wiki!
 
 This is an example that uses dropwizard to create a basic REST api for home locations and plot them in a google map.
@@ -5,9 +6,11 @@ This is an example that uses dropwizard to create a basic REST api for home loca
 You willl need to have installed:
 Maven
 MySql
-   User and pwd are configured in config.xml and setupDatabase.bat
+   User and pwd are configured in config.xml
 
 To start the app just execute these commands:
-setupDatabase.bat
-mvn package
+build.bat
 startApp.bat
+
+You'll be prompted for the database password on each command.
+</pre>
